@@ -1,0 +1,23 @@
+{
+  "method": "B0",
+  "model": "glm-5.3-flash",
+  "api_key_env": "B0_API_KEY",
+  "upstream_commit": "d4431c2e4a695cbe43c33aab2adaa304a37ae64a",
+  "data_revision": "ec45ecb2f526e60fb54553b2c35ad49d7f790b75",
+  "factory": "baseline.utils.create_code_agent_with_chat_llm",
+  "factory_selection": "The requested model is outside the pinned upstream is_reasoning_llm list, so use its standard CodeAgent branch.",
+  "thinking": "Provider default. Final content is passed to the CodeAgent parser.",
+  "max_steps": 10,
+  "native_max_tokens": 3000,
+  "omit_native_output_limit": false,
+  "code_timeout_seconds": 600,
+  "request_timeout_seconds": 600,
+  "python_version": "3.11.10",
+  "task_concurrency_control": "configs/b0_task_workers.json",
+  "request_concurrency_control": "configs/b0_request_concurrency.json",
+  "execution": "Official CodeAgent and stateful LocalPythonInterpreter run in a distinct low-UID chroot. Parent process performs model HTTP requests. No API credentials enter the child.",
+  "submission_stem": "baseline_glm_5_3_flash",
+  "trust_env": false,
+  "http_success_output_handling": "Return model text to the official CodeAgent parser and its native feedback loop. Normalize nullable content to empty text at the model wrapper boundary.",
+  "base_url_env": "B0_BASE_URL"
+}

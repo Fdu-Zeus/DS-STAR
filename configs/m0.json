@@ -1,0 +1,30 @@
+{
+  "method": "M0",
+  "model": "deepseek-flash",
+  "base_url": "https://api.deepseek.com",
+  "api_key_env": "DEEPSEEK_API_KEY",
+  "thinking": "provider default, thinking/reasoning_effort fields omitted",
+  "temperature": 1.0,
+  "upstream_defaults": {
+    "--llm": "gemini-3.5-flash",
+    "--debug_round": 5,
+    "--max_workers": 10,
+    "--max_round": 20
+  },
+  "code_timeout_seconds": 600,
+  "request_timeout_seconds": 600,
+  "upstream_commit": "6c05b01e30f01489af12708e99eda932e44d10ba",
+  "data_revision": "ec45ecb2f526e60fb54553b2c35ad49d7f790b75",
+  "task_concurrency_schedule": {
+    "development": 4,
+    "formal_warmup_observed": 8,
+    "formal_rolling_initial": 16,
+    "formal_rolling_maximum": 64
+  },
+  "task_concurrency_control": "configs/m0_task_workers.json",
+  "max_console_output_bytes": 1048576,
+  "context_limit_tokens_observed": 1048576,
+  "excessive_console_output_action": "Preserve full raw output and return an execution error to the official debugging loop.",
+  "request_concurrency_control": "configs/m0_request_concurrency.json",
+  "request_concurrency_after_balance_restore": 32
+}

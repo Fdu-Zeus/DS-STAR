@@ -1,0 +1,65 @@
+{
+  "method": "B0",
+  "model": "glm-5.3-flash",
+  "official_formal_accuracy": null,
+  "stages": {
+    "dev": {
+      "total": 10,
+      "status_counts": {
+        "completed": 10
+      },
+      "attempt_status_counts": {
+        "blocked_api": 4,
+        "completed": 10
+      },
+      "selected_adapter_version_counts": {
+        "b0-v3": 10
+      },
+      "known_usage": {
+        "calls": 77,
+        "responses_with_usage": 73,
+        "prompt_tokens": 651315,
+        "completion_tokens": 28670,
+        "total_tokens": 679985
+      },
+      "calls_without_reported_usage": 4
+    },
+    "default": {
+      "total": 450,
+      "status_counts": {
+        "completed": 450
+      },
+      "attempt_status_counts": {
+        "completed": 450,
+        "infrastructure_failed": 18
+      },
+      "selected_adapter_version_counts": {
+        "b0-v3": 54,
+        "b0-v4": 396
+      },
+      "known_usage": {
+        "calls": 3623,
+        "responses_with_usage": 3622,
+        "prompt_tokens": 32505486,
+        "completion_tokens": 1902451,
+        "total_tokens": 34407937
+      },
+      "calls_without_reported_usage": 1
+    }
+  },
+  "development_evaluation": {
+    "total": 10,
+    "completed": 10,
+    "correct": 4,
+    "accuracy": 0.4
+  },
+  "export": {
+    "rows": 450,
+    "unique_ids": 450,
+    "nonempty_answers": 437,
+    "empty_strings": 13,
+    "null_answers": 0,
+    "failed_tasks": 0,
+    "order_matches_manifest": true
+  }
+}

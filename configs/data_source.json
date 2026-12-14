@@ -1,0 +1,16 @@
+{
+  "repo_id": "adyen/DABstep",
+  "revision": "ec45ecb2f526e60fb54553b2c35ad49d7f790b75",
+  "files": [
+    "README.md",
+    "data/context/acquirer_countries.csv",
+    "data/context/fees.json",
+    "data/context/manual.md",
+    "data/context/merchant_category_codes.csv",
+    "data/context/merchant_data.json",
+    "data/context/payments-readme.md",
+    "data/context/payments.csv",
+    "data/tasks/all.jsonl",
+    "data/tasks/dev.jsonl"
+  ]
+}
